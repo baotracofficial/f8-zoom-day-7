@@ -1,0 +1,386 @@
+/* ========================================
+   Design Tokens
+======================================== */
+:root {
+    /* Font families */
+    --site-font-body: "Source Sans Pro", system-ui, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+
+    --site-font-heading: "PT Sans", system-ui, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+
+    --site-font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+
+    /* Font sizes */
+    --site-fs-base: 1.6rem;
+    --site-fs-sm: 1.4rem;
+    --site-fs-lg: 1.8rem;
+
+    /* Heading font sizes */
+    --site-fs-h1: 5.6rem;
+    --site-fs-h2: 3.6rem;
+    --site-fs-h3: 3.2rem;
+    --site-fs-h4: 2.6rem;
+    --site-fs-h5: 2rem;
+    --site-fs-h6: 1.6rem;
+
+    /* Font weights */
+    --site-fw-regular: 400;
+    --site-fw-medium: 500;
+    --site-fw-semibold: 600;
+    --site-fw-bold: 700;
+
+    --site-fw-body: var(--site-fw-regular);
+    --site-fw-heading: var(--site-fw-bold);
+
+    /* Line heights */
+    --site-lh-base: 1.6;
+    --site-lh-heading: 1.2;
+
+    /* Brand colors */
+    --site-color-primary: #b80257;
+    --site-color-primary-contrast: #ffffff;
+
+    --site-color-secondary: #783df0;
+    --site-color-secondary-contrast: #ffffff;
+
+    --site-color-accent: #960247;
+
+    /* Text colors */
+    --site-color-text: #4a4a4a;
+    --site-color-text-muted: #666666;
+    --site-color-heading: #262626;
+
+    /* Link colors */
+    --site-color-link: var(--site-color-primary);
+    --site-color-link-hover: var(--site-color-accent);
+    --site-color-link-active: #750238;
+
+    /* Surface colors */
+    --site-color-bg: #ffffff;
+    --site-color-bg-alt: #f5f5f5;
+    --site-color-border: #e5e5e5;
+
+    /* Semantic colors */
+    --site-color-success: #18794e;
+    --site-color-success-bg: #e3f3e9;
+
+    --site-color-warning: #875600;
+    --site-color-warning-bg: #fff4d6;
+
+    --site-color-error: #b42318;
+    --site-color-error-bg: #fee4e2;
+
+    --site-color-info: #175cd3;
+    --site-color-info-bg: #e0edff;
+
+    /* Dark palette */
+    --site-color-dark: #242222;
+    --site-color-dark-text: #ffffff;
+    --site-color-dark-muted: #b5b5b5;
+
+    /* Spacing */
+    --site-space-xs: 0.4rem;
+    --site-space-sm: 0.8rem;
+    --site-space-md: 1.6rem;
+    --site-space-lg: 2.4rem;
+    --site-space-xl: 3.2rem;
+    --site-space-2xl: 4.8rem;
+    --site-space-3xl: 6.4rem;
+    --site-space-4xl: 9.6rem;
+
+    --site-gap: 3rem;
+
+    /* Border radius */
+    --site-radius-sm: 0.4rem;
+    --site-radius-md: 0.8rem;
+    --site-radius-lg: 1.6rem;
+    --site-radius-full: 9999px;
+
+    /* Transitions */
+    --site-transition-fast: 150ms ease;
+    --site-transition-base: 250ms ease;
+
+    /* Layout */
+    --site-container: 114rem;
+    --site-container-pad: 1.5rem;
+
+    /* Buttons */
+    --site-btn-py: 1.2rem;
+    --site-btn-px: 2.4rem;
+    --site-btn-radius: var(--site-radius-sm);
+    --site-btn-fw: var(--site-fw-semibold);
+
+    --site-btn-primary-bg: var(--site-color-primary);
+    --site-btn-primary-fg: var(--site-color-primary-contrast);
+
+    --site-btn-primary-hover-bg: var(--site-color-accent);
+    --site-btn-primary-hover-fg: var(--site-color-primary-contrast);
+
+    --site-btn-primary-active-bg: var(--site-color-link-active);
+
+    /* Forms */
+    --site-form-bg: var(--site-color-bg);
+    --site-form-border: #999999;
+    --site-form-radius: var(--site-radius-sm);
+    --site-form-label-fw: var(--site-fw-semibold);
+
+    /* Accessibility */
+    --site-focus-color: var(--site-color-secondary);
+    --site-focus-width: 2px;
+    --site-focus-offset: 2px;
+}
+
+
+/* ========================================
+   Base
+======================================== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    margin: 0;
+    background: var(--site-color-bg);
+    color: var(--site-color-text);
+    font-family: var(--site-font-body), sans-serif;
+    font-size: var(--site-fs-base);
+    font-weight: var(--site-fw-body);
+    line-height: var(--site-lh-base);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+
+/* ========================================
+   Typography
+======================================== */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0 0 var(--site-space-md);
+    color: var(--site-color-heading);
+    font-family: var(--site-font-heading), sans-serif;
+    font-weight: var(--site-fw-heading);
+    line-height: var(--site-lh-heading);
+    text-wrap: balance;
+}
+
+h1 {
+    font-size: var(--site-fs-h1);
+}
+
+h2 {
+    font-size: var(--site-fs-h2);
+}
+
+h3 {
+    font-size: var(--site-fs-h3);
+}
+
+h4 {
+    font-size: var(--site-fs-h4);
+}
+
+h5 {
+    font-size: var(--site-fs-h5);
+}
+
+h6 {
+    font-size: var(--site-fs-h6);
+}
+
+p,
+ul,
+ol,
+blockquote,
+figure {
+    margin: 0 0 var(--site-space-md);
+}
+
+b,
+strong {
+    font-weight: var(--site-fw-bold);
+}
+
+small {
+    font-size: var(--site-fs-sm);
+    color: var(--site-color-text-muted);
+}
+
+code,
+kbd,
+samp,
+pre {
+    font-family: var(--site-font-mono), monospace;
+}
+
+pre {
+    overflow-x: auto;
+}
+
+
+/* ========================================
+   Links
+======================================== */
+a {
+    color: var(--site-color-link);
+    text-decoration: none;
+    text-underline-offset: 0.15em;
+    transition: color var(--site-transition-fast);
+
+    &:hover {
+        color: var(--site-color-link-hover);
+    }
+
+    &:active {
+        color: var(--site-color-link-active);
+    }
+}
+
+
+/* ========================================
+   Media
+======================================== */
+img,
+svg,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+img,
+video {
+    display: block;
+}
+
+
+/* ========================================
+   Horizontal Rule
+======================================== */
+hr {
+    border: 0;
+    border-top: 1px solid var(--site-color-border);
+    margin: var(--site-space-xl) 0;
+}
+
+
+/* ========================================
+   Form Controls
+======================================== */
+input:not(
+    [type="checkbox"],
+    [type="radio"],
+    [type="submit"],
+    [type="button"],
+    [type="reset"],
+    [type="hidden"],
+    [type="image"],
+    [type="range"],
+    [type="color"],
+    [type="file"]
+),
+select,
+textarea {
+    width: 100%;
+    min-width: 0;
+    padding: var(--site-space-sm) var(--site-space-md);
+    border: 1px solid var(--site-form-border);
+    border-radius: var(--site-form-radius);
+    background: var(--site-form-bg);
+    color: var(--site-color-text);
+    transition: border-color var(--site-transition-fast);
+
+    &:focus {
+        border-color: var(--site-focus-color);
+    }
+
+    &:user-invalid {
+        border-color: var(--site-color-error);
+    }
+}
+
+textarea {
+    resize: vertical;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: var(--site-space-xs);
+    color: var(--site-color-heading);
+    font-weight: var(--site-form-label-fw);
+}
+
+::placeholder {
+    color: var(--site-color-text-muted);
+    opacity: 1;
+}
+
+
+/* ========================================
+   Form States
+======================================== */
+input[type="checkbox"],
+input[type="radio"],
+input[type="range"] {
+    accent-color: var(--site-color-primary);
+}
+
+button:disabled,
+input:disabled,
+select:disabled,
+textarea:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+
+/* ========================================
+   Accessibility
+======================================== */
+:focus-visible {
+    outline: var(--site-focus-width) solid var(--site-focus-color);
+    outline-offset: var(--site-focus-offset);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        transition-delay: 0ms !important;
+        animation-duration: 0.01ms !important;
+        animation-delay: 0ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+
+/* ========================================
+   Container
+======================================== */
+.site-container {
+    width: 100%;
+    max-width: calc(
+            var(--site-container) + 2 * var(--site-container-pad)
+    );
+    margin-inline: auto;
+    padding-inline: var(--site-container-pad);
+}
